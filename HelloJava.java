@@ -1,1 +1,3 @@
-public void printHelloWorld(){}
+public void printHelloWorld(){
+	"HI Mohmaed"
+}
